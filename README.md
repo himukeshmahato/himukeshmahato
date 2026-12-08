@@ -12,12 +12,12 @@ Computer Engineering undergraduate at **Kantipur Engineering College** (IOE) foc
 ---
 
 ### Featured Projects
+- **[web-pentesting-python-labs](https://github.com/himukeshmahato/web-pentesting-python-labs)** — Python scripts and lab exercises for web penetration testing and security auditing.
 - **[mobile-price-prediction](https://github.com/himukeshmahato/mobile-price-prediction)** — Machine learning model predicting smartphone price ranges from hardware specs.
 - **[wapproject](https://github.com/himukeshmahato/wapproject)** — Full-stack web application project built for Web Application Programming coursework.
-- **[toc-compiler-design](https://github.com/himukeshmahato/toc-compiler-design)** — Implementations of Theory of Computation and Compiler Design concepts.
-
+- **[learning-with-gaming](https://github.com/himukeshmahato/learning-with-gaming)** — Interactive web-based educational game project.
 
 ---
 
 ### Currently Exploring
-- Network & web application security 
+- Network & web application security
